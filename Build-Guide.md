@@ -2,7 +2,7 @@
 
 This step by step guide shall give anyone an insight on how the **utf-8 sampflified** is build. 
 To make sure you know which part needs to be placed where and what resistor values etc. are needed take a look at the BOM.
-When starting make sure you have a good working _soldering iron_, some _high quality solder_, around _60 minutes of time_ and the _parts_ and _pcb_ lined up and ready to go. Your pcb should look like this:
+When starting make sure you have a good working _soldering iron_, some _high quality solder_ and the _parts_ and _pcb_ lined up and ready to go. Your pcb should look like this:
 
 ![pcb](https://github.com/wgd-modular/utf-8-samplified/assets/39430842/f060cfca-89d2-4548-a6a2-d453d2ab800a)
 
@@ -15,7 +15,7 @@ Start by putting all resistors in their spot and solder them in. Then continue w
 
 ### Capacitors and OP-Amp
 
-Follow up with the 3 100nF capacitors and the TL072 Op-Amp. Orientation does not matter for the 3 capacitor while it is important on the TL072. It is suggested to use a socket for the Op-Amp like shown in this picture:
+Follow up with the 3 100nF capacitors and the TL072 Op-Amp. Orientation does not matter for the 3 capacitor while it is important on the TL072. It is suggested to use a socket for the Op-Amp like shown in the picture. This makes it easy to swap out the TL072. Only solder in the socket now - do not place the TL072 yet.
 
 
 ![capacitors](https://github.com/wgd-modular/utf-8-samplified/assets/39430842/0b72c351-9835-4551-820d-b2f051da1d95)
@@ -23,7 +23,7 @@ Follow up with the 3 100nF capacitors and the TL072 Op-Amp. Orientation does not
 ### Headers and electrolytic capacitor
 
 
-Turn your pcb around and sole in your 2x5 male header for the power connector, two 1x15 female headers that will hold your Arduino Nano in place and finish the backside with the electrolytic capacitor - again paying attention to the orientation.
+Turn your pcb around and sole in your 2x5 male header for the power connector, two 1x15 female headers that will hold your Arduino Nano in place. The female headers allow to swap the arduino quickly. Finish the backside with the electrolytic capacitor - again paying attention to the orientation.
 
 ![back](https://github.com/wgd-modular/utf-8-samplified/assets/39430842/a395a47b-5add-4dc0-851e-5e2406072697)
 
