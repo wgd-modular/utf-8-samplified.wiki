@@ -1,3 +1,5 @@
+The following sections will explain the structure of the firmware and briefly explain how to replace samples on the ute-8 samplified.
+
 ## General firmware structure
 
 The samples played by the module are located in the `drum_samples.h` file that is imported in the firmware via the following statement:
