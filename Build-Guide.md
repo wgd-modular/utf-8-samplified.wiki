@@ -30,7 +30,7 @@ Turn your pcb around and sole in your 2x5 male header for the power connector, t
 ### Jacks and LEDs
 
 
-Now it is time to solder in the parts going through the front panel. For that put all jacks and LEDs in their place and put the front panel on the module. Make sure everything lines up and all LEDs are going through the panel completely. Solder everything in place and your pcb should look like the following picture. Now go ahead and place your TL072 in the socket paying attention to its orientation so the notches line up - otherwise your module will look like it is working but you won't receive any output.
+Now it is time to solder in the parts going through the front panel. For that put all jacks and LEDs in their place. The long leg of each LED goes into the round pad while the shorter leg goes into the square pad - **don't** take this for granted on other builds this might be different. Now put the front panel on the module. Make sure everything lines up and all LEDs are going through the panel completely. Solder everything in place and your pcb should look like the following picture. Now go ahead and place your TL072 in the socket paying attention to its orientation so the notches line up - otherwise your module will look like it is working but you won't receive any output.
 
 ![jacks](https://github.com/wgd-modular/utf-8-samplified/assets/39430842/d5b789f8-9321-4e1c-8b8e-ff1addbc84cd)
 
